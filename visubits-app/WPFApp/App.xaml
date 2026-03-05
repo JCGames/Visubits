@@ -1,0 +1,8 @@
+﻿<Application x:Class="Visubits.WPFApp.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:Visubits.WPFApp">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
